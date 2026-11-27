@@ -1,13 +1,18 @@
 [project]
 name = "activite1-ia"
 version = "0.1.0"
-description = "Add your description here"
+description = "Exercices pratiques de régression et de classification avec PyTorch"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "ipykernel>=7.4.0",
+    "matplotlib",
+    "nbconvert",
     "numpy>=2.5.3",
+    "scikit-learn",
     "torch>=2.14.1",
+    "torchvision",
+    "torchviz",
 ]
 
 [project.scripts]
